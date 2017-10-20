@@ -61,7 +61,7 @@ Note the `views` and `viewModels` directories there, those will be our main prio
 
 ![](https://www.objc.io/images/issue-13/mvvm1-16d81619.png)
 
-So those directories will be our main priority.
+So those directories will be our main priority. Views being the HTML files that will contain all of our structure of elements to show and ViewModels being the JAVASCRIPT files that will act as the controller of each given view, with all the logic to interact with the actions triggered from the view.
 
 ## First run is the most important
 
