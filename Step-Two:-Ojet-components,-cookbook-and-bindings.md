@@ -26,7 +26,31 @@ If you remember on the last step we created a view and view model called `home` 
 3. The javascript code is a bit tricky, you won't be needing the apply bindings section and neither the whole require section. You basically will need to copy the bit inside the `ChartModel` function into the `homeContentViewModel` function inside the `home.js` file
 4. Change the `this` values to `self` in the javascript code you just pasted
 5. You will need to add the library for the chart `ojs/ojchart` in the array of the define libraries at the `home.js` file, plus you will need to open the `main.js` file and add the `ojs/ojmodule` library in the require definition.
-
+```html
+define(['ojs/ojcore', 'knockout','ojs/ojchart'
+], function (oj, ko) {
+    /**
+     * The view model for the main content view template
+     */
+    function homeContentViewModel() {
+        var self = this;
+        self.myMessage=ko.observable('Hello world');
+        /* chart data */
+        var bubbleSeries = [{name : "Series 1", items : [{x:15, y:25, z:5}, {x:25, y:30, z:12}, {x:25, y:45, z:12}]},
+                            {name : "Series 2", items : [{x:15, y:15, z:8}, {x:20, y:35, z:14}, {x:40, y:55, z:35}]},
+                            {name : "Series 3", items : [{x:10, y:10, z:8}, {x:18, y:55, z:10}, {x:40, y:50, z:18}]},
+                            {name : "Series 4", items : [{x: 8, y:20, z:6}, {x:11, y:30, z: 8}, {x:30, y:40, z:15}]}];
+    
+        var bubbleGroups = ["Group A", "Group B", "Group C"];
+  
+        
+        self.bubbleSeriesValue = ko.observableArray(bubbleSeries);
+        self.bubbleGroupsValue = ko.observableArray(bubbleGroups);
+    }
+    
+    return homeContentViewModel;
+});
+```
 This last step is needed for the libraries required for the components load exactly at the time the are needed, not after or before.
 
 As of now the view is ready and bind, but if you go ahead and run it this new part won't show anywhere. This is because we are still not calling this model to be visible in any section of our **one page** application.
@@ -61,3 +85,4 @@ ojet serve
 ```
 
 If everything went well you should be able to see the title of the application plus the graph that we just added. Any problems that you encounter please review the code for this release.
+Feel free to play around with the code to get an idea of how it works.
