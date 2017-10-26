@@ -224,4 +224,6 @@ ko.applyBindings(app, document.getElementById('globalBody'));
 
 You should be able to see the heading with the name you put on the view model.
 
+7. As an additional step let's add a new view and viewModel called `home`. In preparation for the next step.
+
 Now you are ready to go to step 2.
