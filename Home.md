@@ -9,6 +9,6 @@ There is already documentation and snippets of code on the official [Oracle Jet 
 ## Getting started
 
 1. Follow the instructions on the '[Getting Started](http://www.oracle.com/webfolder/technetwork/jet/globalGetStarted.html)' page
-2. Fork or download the template code that is on this repository.
+2. Download the template code that is on this repository. Each step is represented as a release , so please start with Initial version or tag 0.1 and so on.
 
 You are ready for the intro!
