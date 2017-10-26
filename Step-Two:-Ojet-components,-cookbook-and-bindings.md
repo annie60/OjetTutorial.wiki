@@ -26,7 +26,7 @@ If you remember on the last step we created a view and view model called `home` 
 3. The javascript code is a bit tricky, you won't be needing the apply bindings section and neither the whole require section. You basically will need to copy the bit inside the `ChartModel` function into the `homeContentViewModel` function inside the `home.js` file
 4. Change the `this` values to `self` in the javascript code you just pasted
 5. You will need to add the library for the chart `ojs/ojchart` in the array of the define libraries at the `home.js` file, plus you will need to open the `main.js` file and add the `ojs/ojmodule` library in the require definition.
-```html
+```javascript
 define(['ojs/ojcore', 'knockout','ojs/ojchart'
 ], function (oj, ko) {
     /**
