@@ -67,7 +67,7 @@ So those directories will be our main priority. Views being the HTML files that 
 
 Okay now that we have a basic knowledge of what do we have, it's time to build and run it.
 
-1. On a terminal enter `ojet build`
+1. On a terminal go to the directory in which the project is and enter `ojet build`
 2. Now go ahead and enter on the terminal `ojet serve`.
 3. You are done!
 
