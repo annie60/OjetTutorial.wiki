@@ -2,7 +2,7 @@
 
 This repository will allow you to have a guideline on how to start with working with Oracle Jet.
 
-Oracle Jet is a frameworks that uses all the best features of technologies as Javascript, Knockout and Require, if you are not familiar with those I strongly recommend to visit the [Knockout Page](http://learn.knockoutjs.com) for a quick tutorial on how it works and also visit the [Require JS page](http://www.requirejs.org) for a better understanding on how it works.
+Oracle Jet is a framework that uses all the best features of technologies as Javascript, Knockout and Require, if you are not familiar with those I strongly recommend to visit the [Knockout Page](http://learn.knockoutjs.com) for a quick tutorial on how it works and also visit the [Require JS page](http://www.requirejs.org) for a better understanding on how it works.
 
 There is already documentation and snippets of code on the official [Oracle Jet page](http://www.oracle.com/webfolder/technetwork/jet/index.html) , also there is an introduction course or [MOOC](https://www.youtube.com/watch?v=mjgQUctDk_c) in case you want to start there but is not necessary for this tutorial.
 
