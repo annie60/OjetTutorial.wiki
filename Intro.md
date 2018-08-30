@@ -67,11 +67,10 @@ So those directories will be our main priority. Views being the HTML files that 
 
 Okay now that we have a basic knowledge of what do we have, it's time to build and run it.
 
-1. On a terminal go to the directory in which the project is and enter `ojet build`
-2. Now go ahead and enter on the terminal `ojet serve`.
-3. You are done!
+1. On a terminal go to the directory in which the project is and enter on the terminal `ojet serve`.
+2. You are done!
 
-If it all went well you should had seen that after the build finished successfully, the web directory should had been created. As you enter the second instruction it should had open the browser with a blank page.
+If it all went well you should had seen that after the build finished successfully, the web directory should had been created and it should had open the browser with a blank page.
 
 In case you had any error while building, please make sure that you have download the 4.0 version of Oracle Jet plus the tooling.
 
